@@ -33,7 +33,7 @@ I'm a forward-thinking **Full Stack Engineer** passionate about building scalabl
 
 ## 🌟 Featured Projects
 
-- [Academic ERP Solution](https://github.com/haythambrahem/CRM_PROJECT_AGILE) — Complete ERP for academic institutions, built with modern architecture.
+- [Academic ERP Solution](https://github.com/siwar-djebbi/TechOps.git) — Complete ERP for academic institutions, built with modern architecture.
 - [frontend-ctx](https://github.com/haythambrahem/frontend-ctx) & [backend-ctx](https://github.com/haythambrahem/backend-ctx) — My PFE at BNA, showcasing full-stack best practices.
 - [ARENA](https://github.com/haythambrahem/ARENA) — Experimenting with innovative tech stacks.
 - [9antra](https://github.com/Maddouri-Ahmed/9antra) — Collaborative platform project.
